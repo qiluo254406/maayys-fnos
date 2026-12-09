@@ -1,5 +1,5 @@
 appname               = maayys-fnos
-version               = 1.0.11
+version               = 1.0.12
 display_name          = MaaYYs
 desc                  = 阴阳师自动化（MaaFramework + MXU Web 控制台），在浏览器里配置任务、看实时日志与截图
 platform              = x86
@@ -14,4 +14,4 @@ ctl_stop              = true
 os_min_version        = 1.1.3100
 service_port          = 12701
 checkport             = false
-changelog             = 1.0.11: 由 CI 按上游 v4.1.3 自动构建。 1.0.10: 由 CI 按上游 v4.1.1 自动构建。 1.0.9: 由 CI 按上游 v4.0.9 自动构建。 跟上游对齐 —— 上游 MaaYYs 把 MXU / MaaFramework 的版本锁在自己 CI 里（分别是 TanyaShue/MXU 的 1.4.2 与 5.14.3），而 MaaXYZ 官方已到 2.8.1 / 5.15.0，所以加了两个构建开关 --mxu-version / --maafw-version（CI 手动触发时也有对应输入），可以只换这两样、不动上游资源，实际用了哪个版本会写进 latest.json。镜像瘦身：91MB 的 fonts-noto-cjk 换成 5MB 文泉驿微米黑，容器内字体只影响 MAAYYS_VNC 排障通道，界面本身由浏览器渲染，省约 85MB。新增环境变量 MAAYYS_AUTORUN_INSTANCE，容器启动后自动执行指定实例（配合应用开机自启即可无人值守），且只在容器的首次启动生效，避免 mxu 崩溃重启时重复执行。另有两点稳定性改进：等待 Web 服务时先读 MXU 配置里的 webServerPort 再兜底扫默认区间，界面里改过端口也不会卡死；程序文件指纹加入覆盖版本，只换 MXU 时也能正确刷新。
+changelog             = 1.0.12: 由 CI 按上游 v4.1.5 自动构建。 1.0.11: 由 CI 按上游 v4.1.3 自动构建。 1.0.10: 由 CI 按上游 v4.1.1 自动构建。
