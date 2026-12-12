@@ -1,5 +1,5 @@
 appname               = maayys-fnos
-version               = 1.0.13
+version               = 1.0.14
 display_name          = MaaYYs
 desc                  = 阴阳师自动化（MaaFramework + MXU Web 控制台），在浏览器里配置任务、看实时日志与截图
 platform              = x86
@@ -14,4 +14,4 @@ ctl_stop              = true
 os_min_version        = 1.1.3100
 service_port          = 12701
 checkport             = false
-changelog             = 1.0.13: 由 CI 按上游 v4.1.6 自动构建。 1.0.12: 由 CI 按上游 v4.1.5 自动构建。 1.0.11: 由 CI 按上游 v4.1.3 自动构建。
+changelog             = 1.0.14: 由 CI 按上游 v4.1.8 自动构建。 1.0.13: 由 CI 按上游 v4.1.6 自动构建。 1.0.12: 由 CI 按上游 v4.1.5 自动构建。
